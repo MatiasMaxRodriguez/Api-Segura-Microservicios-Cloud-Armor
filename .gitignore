@@ -1,0 +1,72 @@
+# ==============================================================================
+# Archivos de Terraform y OpenTofu (Archivos temporales y de estado)
+# ==============================================================================
+# Directorios de inicialización local de módulos e instaladores
+.terraform/
+.terraform.lock.hcl
+
+# Archivos de estado local (¡Contienen datos sensibles!)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Archivos de registro de errores y overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# ==============================================================================
+# Variables con Valores Sensibles y Secretos
+# ==============================================================================
+# Ignorar todos los archivos .tfvars excepto los de ejemplo (.tfvars.example)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.template
+
+# ==============================================================================
+# Credenciales de Google Cloud (GCP) y Llaves Privadas
+# ==============================================================================
+*credentials*.json
+*service-account*.json
+*sa-key*.json
+gcp-key.json
+.gcp-key.json
+*.pem
+*.key
+*.crt
+*.p12
+
+# ==============================================================================
+# Guías y Reglas de Agentes / Skills (Solicitado explícitamente)
+# ==============================================================================
+agent.md
+agents.md
+AGENTS.md
+skill.md
+skills.md
+SKILLS.md
+skills-lock.json
+
+# ==============================================================================
+# Archivos de Entorno y Sistema Operativo / IDEs
+# ==============================================================================
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# VSCode y JetBrains
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo

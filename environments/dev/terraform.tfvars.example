@@ -1,0 +1,11 @@
+# Archivo de ejemplo de valores de variables de entorno para desarrollo (DEV)
+# Copiar este archivo a 'terraform.tfvars' y reemplazar con el ID del proyecto GCP real.
+
+project_id  = "mi-proyecto-gcp-dev-123456"
+region      = "us-central1"
+environment = "dev"
+
+secrets = {
+  "db-password" = "MiPasswordSuperSegura2026!"
+  "jwt-secret"  = "MiTokenSecretoParaFirmarJWT"
+}
